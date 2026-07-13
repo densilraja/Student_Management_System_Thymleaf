@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- <link rel="" href=""> -->
+    <title>Registration Form</title>
+  </head>
+  <body>
+    <h1>Enter Student Details to Register</h1>
+    <form th:action="@{save}" method="post" th:object="${student}">
+      <table>
+        <tr>
+          <td><label for="">Name : </label></td>
+          <td>
+            <input
+              type="text"
+              th:field="*{name}"
+              placeholder="Enter your name"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">College : </label></td>
+          <td>
+            <input
+              type="text"
+              th:field="*{clg}"
+              placeholder="Enter your College"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">age : </label></td>
+          <td>
+            <input
+              type="number"
+              th:field="*{age}"
+              placeholder="Enter your age"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">CGPA : </label></td>
+          <td>
+            <input
+              type="text"
+              th:field="*{cgpa}"
+              placeholder="Enter your CGPA"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><input type="submit" value="Register" /></td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records</title>
+</head>
+<body>
+    <table border="2">
+        <tr>
+            <th>ID</th>
+            <th>NAME</th>
+            <th>COLLEGE</th>
+            <th>AGE</th>
+            <th>CGPA</th>
+        </tr>
+        <tr th:each="s:${std}">
+            <td th:text="${s.id}"></td>
+            <td th:text="${s.name}"></td>
+            <td th:text="${s.clg}"></td>
+            <td th:text="${s.age}"></td>
+            <td th:text="${s.cgpa}"></td>
+        </tr>
+    </table>
+</body>
+</html>
